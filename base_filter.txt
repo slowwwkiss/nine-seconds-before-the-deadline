@@ -1,0 +1,13 @@
+[0:v]fps=30,format=yuv420p,
+drawbox=x=0:y=0:w='1080*(1-t/10)':h=16:color=0xFF2E88:t=fill:enable='lt(t,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='NINE SECONDS BEFORE THE DEADLINE':fontsize=44:fontcolor=white:x=(w-text_w)/2:y=140,
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='$100 bounty on the line':fontsize=42:fontcolor=0xFF4D9D:x=(w-text_w)/2:y=210,
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='%{eif\:ceil(10-t)\:d}':fontsize=560:fontcolor=white:x=(w-text_w)/2:y=560:enable='between(t,0,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='entries landing':fontsize=56:fontcolor=0xFF4D9D:x=(w-text_w)/2:y=1260:enable='lt(t,4)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='scoreboard settling':fontsize=56:fontcolor=0xFF4D9D:x=(w-text_w)/2:y=1260:enable='between(t,4,8)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='the last entry is in':fontsize=56:fontcolor=0xFF4D9D:x=(w-text_w)/2:y=1260:enable='between(t,8,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='LOCKED':fontsize=280:fontcolor=0xFF2E88:x=(w-text_w)/2:y=620:enable='gte(t,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='The $100 bounty just closed.':fontsize=48:fontcolor=white:x=(w-text_w)/2:y=1020:enable='gte(t,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='The last entry is in.':fontsize=48:fontcolor=white:x=(w-text_w)/2:y=1100:enable='gte(t,10)',
+drawtext=fontfile=/home/hatch/workspace/makefun/post-x-nine-seconds-before-the-20261129-0600-v1/JetBrainsMono-Bold.ttf:text='make.fun - where the next contest opens':fontsize=36:fontcolor=0xBBBBBB:x=(w-text_w)/2:y=1740
+[v]
